@@ -15,7 +15,7 @@ More demos will be added, one folder per project.
 ## What these demos are
 
 - **Simulated data only.** No recorded data, animal identifiers or unpublished results are included. Effects in the figures are built into the simulations, so the figures illustrate methods, not findings.
-- **My own re-implementations.** The code here is written for the demos. Where a paper has released its own analysis code, the demo links to it.
+- **My own re-implementations.** The code here is written for the demos. Where a paper has released its own analysis code, the demo links to it. Any image reproduced from a published paper is credited where it appears.
 - **Team science.** These projects were carried out by many people. Each demo says which part I contributed to.
 
 ## Running a demo
