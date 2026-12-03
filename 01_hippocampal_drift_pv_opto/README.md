@@ -1,5 +1,7 @@
 # Representational drift and CA1 PV interneurons
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/williamyixiangzheng/neural-analysis-demo/blob/main/01_hippocampal_drift_pv_opto/demo.ipynb)
+
 A simulated walk-through of two analyses from Figure 7 of
 
 > Tang, W.\*, Chang, H.\*, Liu, C., Perez-Hernandez, S., Zheng, W. Y., Park, J., Karaba, L. A., Oliva, A., & Fernandez-Ruiz, A. (2026). Circuit mechanisms for disentangled representations and generalization in the hippocampus. *Nature Neuroscience*. https://doi.org/10.1038/s41593-026-02491-x
@@ -36,7 +38,9 @@ Hippocampal place cells change their activity slowly over time, even in an uncha
 
 ## Run it
 
-From the repository root:
+**In the browser:** open the notebook in Google Colab with the badge at the top of this page, then choose Runtime → Run all. The first cell downloads the helper files. Running cells needs a Google account.
+
+**On your computer:** from the repository root:
 
 ```bash
 conda env create -f environment.yml

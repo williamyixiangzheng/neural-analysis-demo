@@ -6,9 +6,9 @@ By Y. William Zheng ([research portfolio](https://williamyixiangzheng.github.io/
 
 ## Demos
 
-| Folder | Topic | Related work |
-|---|---|---|
-| [01_hippocampal_drift_pv_opto](01_hippocampal_drift_pv_opto/) | Trial-by-trial stability of CA1 place-cell population activity during optogenetic stimulation of PV interneurons, and its link to behaviour | Tang, Chang et al., *Nature Neuroscience* (2026) |
+| Folder | Topic | Related work | Run online |
+|---|---|---|---|
+| [01_hippocampal_drift_pv_opto](01_hippocampal_drift_pv_opto/) | Trial-by-trial stability of CA1 place-cell population activity during optogenetic stimulation of PV interneurons, and its link to behaviour | Tang, Chang et al., *Nature Neuroscience* (2026) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/williamyixiangzheng/neural-analysis-demo/blob/main/01_hippocampal_drift_pv_opto/demo.ipynb) |
 
 More demos will be added, one folder per project.
 
@@ -19,6 +19,10 @@ More demos will be added, one folder per project.
 - **Team science.** These projects were carried out by many people. Each demo says which part I contributed to.
 
 ## Running a demo
+
+**In the browser:** click a demo's "Open in Colab" badge, then choose Runtime → Run all. Running cells needs a Google account.
+
+**On your computer:**
 
 ```bash
 conda env create -f environment.yml
