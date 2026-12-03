@@ -1,0 +1,30 @@
+# neural-analysis-demo
+
+Small, self-contained demos of neural data analyses from projects I have worked on. Each folder has a notebook that runs end to end on **simulated data** and produces its figures.
+
+By Y. William Zheng ([research portfolio](https://williamyixiangzheng.github.io/WYZ-Neuro-Portfolio/)).
+
+## Demos
+
+| Folder | Topic | Related work |
+|---|---|---|
+| [01_hippocampal_drift_pv_opto](01_hippocampal_drift_pv_opto/) | Trial-by-trial stability of CA1 place-cell population activity during optogenetic stimulation of PV interneurons, and its link to behaviour | Tang, Chang et al., *Nature Neuroscience* (2026) |
+
+More demos will be added, one folder per project.
+
+## What these demos are
+
+- **Simulated data only.** No recorded data, animal identifiers or unpublished results are included. Effects in the figures are built into the simulations, so the figures illustrate methods, not findings.
+- **My own re-implementations.** The code here is written for the demos. Where a paper has released its own analysis code, the demo links to it.
+- **Team science.** These projects were carried out by many people. Each demo says which part I contributed to.
+
+## Running a demo
+
+```bash
+conda env create -f environment.yml
+conda activate neural-analysis-demo
+cd 01_hippocampal_drift_pv_opto
+jupyter lab demo.ipynb
+```
+
+Each notebook uses a fixed random seed, so it reproduces the figures saved in its `figures/` folder.

@@ -1,0 +1,10 @@
+# Generated data (the notebooks simulate what they need)
+data/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
