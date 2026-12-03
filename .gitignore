@@ -12,5 +12,8 @@ __pycache__/
 # Local Claude Code settings and skills
 .claude/
 
+# Work in progress, not published yet (remove this line to publish)
+02_territory_and_place_field_mapping/
+
 # macOS
 .DS_Store
